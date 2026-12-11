@@ -7,7 +7,7 @@ pipeline {
     }
 
     environment {
-        DOCKER_REPO = 'harshinis1310/employee-management-system'
+        DOCKER_REPO = 'harshiniii13/employee-management-system'
     }
 
     stages {
