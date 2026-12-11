@@ -7,7 +7,7 @@ pipeline {
     }
 
     environment {
-        DOCKER_REPO = 'YOUR_DOCKERHUB_USERNAME/employee-management-system'
+        DOCKER_REPO = 'harshinis1310/employee-management-system'
     }
 
     stages {
